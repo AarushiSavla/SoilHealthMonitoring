@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "241891886353",
+    "project_id": "soil-monitor-app-cfeaa",
+    "storage_bucket": "soil-monitor-app-cfeaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:241891886353:android:69f49044275e84eb0fb8b0",
+        "android_client_info": {
+          "package_name": "com.example.soil_monitor_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4Lpncoslc5x6IFCoYsFvlpILMTDDH2mY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
